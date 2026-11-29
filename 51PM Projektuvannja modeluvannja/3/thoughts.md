@@ -21,8 +21,11 @@ okay i have an idea to make authentication and to make a one to one relationship
 
 Okay, I'm feeling a bit overwhelmed. Let's spread this out on a step-by-step basis. I think we need to implement the authentication and authorization because we will need a real clicker page. How do we measure clicking speed by the way? Also, when doing authorization, we need to have certain pages for the admin and certain pages only for the user. Okay, the main question now is not even how to make a sign-off but how to calculate the average clicking speed. Also, we would need to enable matplotlib, which will be shown on a page as a graph.
 
-- [ ] Install TailwindCSS and DaisyUI
-- [ ] Make header on all pages, display its content differently based on auth status
+Okay, so as for the average clicking speed, we need on first click to start a session which will have a stopwatch timer and we will need to calculate the average clicking speed on the run and add it to current sessions data I think
+
+Alrighty we have another problem. It fails to connect to MongoDB. For some reason I really don't like it.
+
+- [x] Install TailwindCSS and DaisyUI
 - [ ] Create user authentication and authorization
 - [ ] Display different pages for different auth levels
 - [ ] Calculate average clicking speed
