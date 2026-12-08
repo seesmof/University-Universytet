@@ -1,11 +1,10 @@
-import numpy as np
 import pandas as pd
 
 # 1 Отримання даних
 file_path = r"C:\work\University-Universytet\51MN Metologija naukovyh doslidjen\3\komyshuvakha-weather.csv"
 data = pd.read_csv(file_path, sep=";")
 
-needed_columns = "Макс,Мін,Середня,Опади,Вітер макс,Вітер сер".split(",")
+needed_columns = ["Макс", "Мін", "Середня", "Опади", "Вітер макс", "Вітер сер"]
 data = data[needed_columns]
 
 for i, column in enumerate(needed_columns):
