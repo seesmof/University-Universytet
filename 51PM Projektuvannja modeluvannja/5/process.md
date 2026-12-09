@@ -1,0 +1,1 @@
+Okay, we need a server (broker) which will process requests and responses. So I had an idea about having a button. Oh we need a separate new page which will have the results of the broker requests. It's on port 1883 and we might need a button to start a broker to start a session or something.
