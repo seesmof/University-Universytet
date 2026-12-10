@@ -16,6 +16,7 @@ Okay, it is the next day. Hallelujah. Thank you, Jesus. Okay, we have three left
 Okay, hallelujah. So we've got the second task done. Now we gotta move to the third. Not a task but a diagram. So what's the third? So the third is about processing the video and text materials. Okay once we have the raw text and video data we can move onto processing it. Thank you Jesus. So we have the third and the last one. It is about processing the news. Тож спешу ми отримуємо сирі дані з місця подій від репортерів. Далі нам треба виправити помилки можливі. Okay once we deed video and text processing we do what? Nothing, this may be it.
 
 - [x] На діграмах знизу в кутку зазначити номер етапу у форматі `А1`, `А2.1`
+- [x] Змінити підписи ресурсів в документі, щоб вони відповідали назвам у `processes.yaml`
+- [x] Додати початкові шаблони всіх процесів
 - [ ] Додати стрілки згори документації
 - [ ] Додати стрілки знизу людських та інші ресурсів
-- [x] Змінити підписи ресурсів в документі, щоб вони відповідали назвам у `processes.yaml`
