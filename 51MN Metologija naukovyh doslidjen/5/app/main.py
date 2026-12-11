@@ -25,6 +25,9 @@ WINDOW_SIZE = 3
 result = bn.move_mean(data["Середня"].to_numpy(), window=WINDOW_SIZE)
 data["Середня"] = result
 
+# This line fixes the plot starting not from the beginning
+# updated_fig = px.line(data_frame=data[2:], y=data["Середня"][2:])
+
 # Plot the new average temperature.
 updated_fig = px.line(data_frame=data, y=data["Середня"])
 updated_fig.show()
