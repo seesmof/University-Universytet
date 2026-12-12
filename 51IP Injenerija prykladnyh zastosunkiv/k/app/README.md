@@ -1,3 +1,3 @@
 cd app
 uv sync
-uv run streamlit run main.py
+uv run python -m streamlit run main.py
