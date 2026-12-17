@@ -1,0 +1,1 @@
+Started filling out the report: added task number, topic, goal and started copying the task requirements. I think i should wait until i finish with the 2nd one and then move onto the third. God help please.
