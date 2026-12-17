@@ -6,4 +6,5 @@ Okay so working on a report for it and now im on chapter 2 comparison of tools u
 
 1. code editor
 2. libraries and packages
-3.
+
+If I in ARIMA is for removing the seasonality, then why add S in SARIMA?
