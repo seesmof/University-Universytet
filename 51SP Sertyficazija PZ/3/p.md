@@ -1,7 +1,8 @@
 Started filling out the report: added task number, topic, goal and started copying the task requirements. I think i should wait until i finish with the 2nd one and then move onto the third. God help please.
 
-- [ ] Прочитати теорію в методичці
-- [ ] Глянути джерела 1-5,7
+- [x] Глянути джерела 1-5,7
+  - Couldn't open or find any, except an abstract of 9000 i think, but i already have it in the repo
+- [ ] Прочитати теорію в методичці: сторінка 20
 - [ ] Глянути ISO/IEC 90003
 - [x] Розібратися з різними видами тестування
 - [ ] Зрозуміти що таке валідація та верифікація
